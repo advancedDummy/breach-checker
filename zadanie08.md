@@ -17,3 +17,5 @@ Po przywróceniu `</h1>`:
 
 # 2. `latest` tylko po weryfikacji
 
+[Actions zakończone niepowodzeniem](https://github.com/advancedDummy/breach-checker/actions/runs/48428069703)
+
