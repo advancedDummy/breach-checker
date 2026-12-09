@@ -2,7 +2,7 @@ name: ci
 
 on:
   push:
-    branches: [main]
+    branches: [main, zadanie-8]
 
 # Domyślnie GITHUB_TOKEN może tylko czytać repozytorium - więcej dostaje tylko job, który tego potrzebuje
 permissions:
