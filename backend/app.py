@@ -71,12 +71,11 @@ def check():
         return jsonify({"error": "pole 'hash' musi być skrótem SHA-1 (40 znaków hex)"}), 400
 
     found, cache_status = find_cached(h)
-
     # Pełny SHA-1 popularnego hasła łatwo odwrócić - w logu tylko początek
     print(f"check: hash={h[:5]}... cache={cache_status}", flush=True)
     send_to_log(h, found)
     return jsonify({"found": found})
-    
+
 @app.get("/health")
 def health():
     # Gotowość = baza odpowiada i tabela jest czytelna; limity czasu, żeby sprawdzenie nie zawisło
