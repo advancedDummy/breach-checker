@@ -99,6 +99,5 @@ services:
     environment:
       GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD}
 
-
 volumes:
   pgdata:
